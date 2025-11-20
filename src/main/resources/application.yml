@@ -1,0 +1,11 @@
+spring:
+  ai:
+    mcp:
+      server:
+        protocol: STATELESS
+        capabilities:
+          tool: true
+          resource: false
+          prompt: false
+          completion: false
+
